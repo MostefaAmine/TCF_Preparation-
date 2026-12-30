@@ -1,6 +1,8 @@
 import { MotionConfig } from 'framer-motion';
 import Navbar from './components/Navbar';
 import HeroSection from './components/HeroSection';
+import ExercisesSection from './components/ExercisesSection';
+import TestSimulationSection from './components/TestSimulationSection';
 
 export default function App() {
   return (
@@ -10,6 +12,8 @@ export default function App() {
           <Navbar />
           <main>
             <HeroSection />
+            <ExercisesSection />
+            <TestSimulationSection />
           </main>
         </div>
       </div>
